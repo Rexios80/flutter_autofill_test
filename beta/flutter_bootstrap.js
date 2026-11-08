@@ -38,10 +38,10 @@ addEventListener("message", eventListener);
 if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"8ec493d4d9cd3cc17a5639d2684e9ad1e22c47b1","wasmHashes":{"chromium/canvaskit.wasm":"4b6545fdede0be2187af63ae729bc576105a2fa094b97f7c36aebafcff785316","wimp.wasm":"4c1bed99ca4208819bcd574f927966305670b64837660e041d481be256ecef22","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","skwasm.wasm":"45ce790fa3c1abcdca41fb0d9c17cf235d81fce1c06a57e2e837c1e767cd5625","canvaskit.wasm":"f9ff49953e861626e1ab92883c56d075d688f2f839b839ae3c200e7ce02396a1","skwasm_heavy.wasm":"99bcc16f5cbf0a6cbbacc8a47d55c8934e520468ec229fcad2295859e1d83dfd"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"},{}]};
+_flutter.buildConfig = {"engineRevision":"1b9ee1a58581e9c51a5fc9b38d42ab80388c6d1d","wasmHashes":{"webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"f2850c8522fd07ea4406f698f85488aa6b0541cbf9a25e853a241e78ab8c8d1e","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"8cc8a3a92f5b3b82d3981b068f883cb76fc97b2fe50c0eb12b43515200460841","canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","skwasm_heavy.wasm":"0827476759917a5c67cb54fdb7c625bba341fccfe7508258dfdce78f18ea905e"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"},{}]};
 
 _flutter.loader.load({
   serviceWorkerSettings: {
-    serviceWorkerVersion: "4200325616" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
+    serviceWorkerVersion: "1586055796" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
   }
 });
